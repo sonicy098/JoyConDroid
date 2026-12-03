@@ -694,7 +694,7 @@ public class BluetoothControllerService extends Service implements BluetoothProf
             } else if (BluetoothAdapter.STATE_DISCONNECTED == state) {
                 deviceConnected = false;
                 BluetoothControllerService.this.state = State.DISCONNECTED;
-                unpairDevice(device);
+                //unpairDevice(device);
                 deviceUnplugged(device);
                 mainHandler.post(() -> deviceDisconnected(getApplicationContext()));
             }
